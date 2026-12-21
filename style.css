@@ -1,0 +1,227 @@
+
+/* Basic page setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #000;
+}
+
+/* Header */
+.topbar {
+    background-color: #fff;
+    color: #000;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar h1 {
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+
+.topbar p {
+    font-size: 14px;
+    color: #444;
+}
+
+.topbar span {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Main layout */
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 25px 35px;
+}
+
+/* Hide radio buttons without affecting their function */
+.layout input[type="radio"] {
+    display: none;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 18px;
+}
+
+.sidebar h2 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.side-note {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.sidebar label {
+    display: block;
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ddd;
+    padding: 11px 13px;
+    margin-bottom: 7px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sidebar label:hover {
+    background-color: #eee;
+}
+
+/* Selected program button */
+#p1:checked ~ .sidebar label[for="p1"],
+#p2:checked ~ .sidebar label[for="p2"],
+#p3:checked ~ .sidebar label[for="p3"],
+#p4:checked ~ .sidebar label[for="p4"],
+#p5:checked ~ .sidebar label[for="p5"],
+#p6:checked ~ .sidebar label[for="p6"],
+#p7:checked ~ .sidebar label[for="p7"],
+#p8:checked ~ .sidebar label[for="p8"],
+#p9:checked ~ .sidebar label[for="p9"],
+#p10:checked ~ .sidebar label[for="p10"],
+#p11:checked ~ .sidebar label[for="p11"],
+#p12:checked ~ .sidebar label[for="p12"],
+#p13:checked ~ .sidebar label[for="p13"],
+#p14:checked ~ .sidebar label[for="p14"],
+#p15:checked ~ .sidebar label[for="p15"],
+#p16:checked ~ .sidebar label[for="p16"],
+#p17:checked ~ .sidebar label[for="p17"],
+#p18:checked ~ .sidebar label[for="p18"],
+#p19:checked ~ .sidebar label[for="p19"],
+#p20:checked ~ .sidebar label[for="p20"] {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+/* Content area */
+.content {
+    flex: 1;
+    min-width: 0;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 25px;
+}
+
+/* Show only the selected program */
+.program {
+    display: none;
+}
+
+#p1:checked ~ .content .program1,
+#p2:checked ~ .content .program2,
+#p3:checked ~ .content .program3,
+#p4:checked ~ .content .program4,
+#p5:checked ~ .content .program5,
+#p6:checked ~ .content .program6,
+#p7:checked ~ .content .program7,
+#p8:checked ~ .content .program8,
+#p9:checked ~ .content .program9,
+#p10:checked ~ .content .program10,
+#p11:checked ~ .content .program11,
+#p12:checked ~ .content .program12,
+#p13:checked ~ .content .program13,
+#p14:checked ~ .content .program14,
+#p15:checked ~ .content .program15,
+#p16:checked ~ .content .program16,
+#p17:checked ~ .content .program17,
+#p18:checked ~ .content .program18,
+#p19:checked ~ .content .program19,
+#p20:checked ~ .content .program20 {
+    display: block;
+}
+
+/* Program heading */
+.number {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.program h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #000;
+}
+
+.question {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* C code display */
+pre {
+    background-color: #f5f5f5;
+    color: #000;
+    border: 1px solid #ddd;
+    padding: 18px;
+    overflow-x: auto;
+    line-height: 1.6;
+    white-space: pre;
+}
+
+code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    color: #555;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Mobile layout */
+@media (max-width: 750px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 18px;
+    }
+
+    .layout {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .program h2 {
+        font-size: 20px;
+    }
+}

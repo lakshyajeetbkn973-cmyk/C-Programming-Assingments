@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Programming Assignments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <h1>C Programming Assignments</h1>
+        <p>Lakshyajeet Singh Bhati</p>
+    </div>
+    <span>BCA First Semester - Dezyne École College</span>
+</header>
+
+<div class="layout">
+
+    <input type="radio" name="program" id="p1" checked>
+    <input type="radio" name="program" id="p2">
+    <input type="radio" name="program" id="p3">
+    <input type="radio" name="program" id="p4">
+    <input type="radio" name="program" id="p5">
+    <input type="radio" name="program" id="p6">
+    <input type="radio" name="program" id="p7">
+    <input type="radio" name="program" id="p8">
+    <input type="radio" name="program" id="p9">
+    <input type="radio" name="program" id="p10">
+    <input type="radio" name="program" id="p11">
+    <input type="radio" name="program" id="p12">
+    <input type="radio" name="program" id="p13">
+    <input type="radio" name="program" id="p14">
+    <input type="radio" name="program" id="p15">
+    <input type="radio" name="program" id="p16">
+    <input type="radio" name="program" id="p17">
+    <input type="radio" name="program" id="p18">
+    <input type="radio" name="program" id="p19">
+    <input type="radio" name="program" id="p20">
+
+    <aside class="sidebar">
+        <h2>Assignments</h2>
+        <p class="side-note">Select a program</p>
+
+        <label for="p1">Program 01</label>
+        <label for="p2">Program 02</label>
+        <label for="p3">Program 03</label>
+        <label for="p4">Program 04</label>
+        <label for="p5">Program 05</label>
+        <label for="p6">Program 06</label>
+        <label for="p7">Program 07</label>
+        <label for="p8">Program 08</label>
+        <label for="p9">Program 09</label>
+        <label for="p10">Program 10</label>
+        <label for="p11">Program 11</label>
+        <label for="p12">Program 12</label>
+        <label for="p13">Program 13</label>
+        <label for="p14">Program 14</label>
+        <label for="p15">Program 15</label>
+        <label for="p16">Program 16</label>
+        <label for="p17">Program 17</label>
+        <label for="p18">Program 18</label>
+        <label for="p19">Program 19</label>
+        <label for="p20">Program 20</label>
+    </aside>
+
+    <main class="content">
+
+        <section class="program program1">
+            <span class="number">PROGRAM 01</span>
+            <h2>Student Marks, Percentage and Division</h2>
+            <p class="question">Write a C program to enter student details and marks, calculate total marks, percentage and division.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    char name[30];
+    float cprog, compfun, oprsys;
+    float totalmarks, percentage;
+    printf("Enter Student's Details -- \n");
+    printf("Enter Student's Name --");
+    scanf("%[^\n]s",&amp;name);
+    printf("Enter Marks Details -- \n");
+    printf("C Programming (0-100) - ");
+    scanf("%f",&amp;cprog);
+    printf("Computer Fundamentals (0-100) - ");
+    scanf("%f",&amp;compfun);
+    printf("Operating System (0-100) - ");
+    scanf("%f",&amp;oprsys);
+    totalmarks = cprog + compfun + oprsys;
+    percentage = (totalmarks*100)/300;
+    printf("\nStudent's details are -- \n\n");
+    printf("Student's Name -- %s\n",name);
+    printf("Marks of C Programming -- %.2f\n",cprog);
+    printf("Marks of Computer Fundamentals -- %.2f\n",compfun);
+    printf("Marks of Operating System -- %.2f\n",oprsys);
+    printf("Total Marks -- %.2f/300 \n",totalmarks);
+    printf("Percentage -- %.2f%% \n",percentage);
+    printf("Division -- ");
+    if (percentage&gt;= 60)
+        printf("First Division\n");
+    else if (percentage&gt;= 48)
+        printf("Second Division\n");
+    else if (percentage&gt;= 30)
+        printf("Third Division\n");
+    else
+        printf("Fail\n");
+}</code></pre>
+        </section>
+
+        <section class="program program2">
+            <span class="number">PROGRAM 02</span>
+            <h2>One, Two or Three Digit Number</h2>
+            <p class="question">Write a C program to check whether the entered number contains one, two or three digits.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int n;
+    char c;
+    system("cls");
+    printf("Enter a Number--");
+    scanf("%d",&amp;n);
+    if(n&gt;=0 &amp;&amp; n&lt;=9)
+        printf("Number is a One digit Number");
+    else if(n&gt;=10 &amp;&amp; n&lt;=99)
+        printf("Number is a Two digit Number");
+    else if(n&gt;=100 &amp;&amp; n&lt;=999)
+        printf("Number is a Three digit Number");
+    else
+        printf("Wrong input, Enter input again");
+    printf("\n\nDo you want to continue this code? If yes press 1 else any other key");
+    c = getch();
+    if(c == '1')
+        main();
+}</code></pre>
+        </section>
+
+        <section class="program program3">
+            <span class="number">PROGRAM 03</span>
+            <h2>Television Price Calculator</h2>
+            <p class="question">Write a C program to calculate television discount and net amount according to television type.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    float price, dis, netamt;
+    char c;
+    printf("Television Price Calculator..\n\n");
+    printf("1. Colour Television\n");
+    printf("2. Black &amp; White Television\n");
+    printf("3. exit\n");
+    c=getch();
+    if(c=='1'){
+        printf("\nColour Television..\n");
+        printf("1. 24\" Television\n");
+        printf("1. 32\" Television\n");
+        c=getch();
+        if(c=='1'){
+            printf("\n24\" Television\n");
+            printf("\nEnter Television Amount -- ");
+            scanf("%f", &amp;price);
+            dis = price * 10/100;
+            netamt = price - dis;
+            printf("\nTelevision Price -- %.2f", price);
+            printf("\nDiscount Amount -- %.2f", dis);
+            printf("\nTelevision Net Amount -- %.2f", netamt);
+        }
+        else if (c=='2'){
+            printf("\n32\" Television\n");
+            printf("\nEnter Television Amount -- ");
+            scanf("%f", &amp;price);
+            dis = price * 15/100;
+            netamt = price - dis;
+            printf("\nTelevision Price -- %.2f", price);
+            printf("\nDiscount Amount -- %.2f", dis);
+            printf("\nTelevision Net Amount -- %.2f", netamt);
+        }
+    }
+    else if (c=='2'){
+        printf("\nBlack &amp; White Television\n");
+            printf("\nEnter Television Amount -- ");
+            scanf("%f", &amp;price);
+            dis = price * 12/100;
+            netamt = price - dis;
+            printf("\nTelevision Price -- %.2f", price);
+            printf("\nDiscount Amount -- %.2f", dis);
+            printf("\nTelevision Net Amount -- %.2f", netamt);
+    }
+    else if (c=='3'){
+        exit(0);
+    };
+}</code></pre>
+        </section>
+
+        <section class="program program4">
+            <span class="number">PROGRAM 04</span>
+            <h2>Palindrome Number</h2>
+            <p class="question">Write a C program to check whether an entered number is a palindrome number.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, temp, rev = 0;
+    printf("Palindrome Number Checker -- \n\n");
+    printf("Enter a Number -- ");
+    scanf("%d",&amp;N);
+    temp = N;
+    while (N &gt; 0){
+        rev = rev * 10 + (N % 10);
+        N = N / 10;
+    }
+    if ( temp == rev){
+        printf("Number %d is a Palindrome Number\n\n", temp);
+    }
+    else{
+        printf("Number %d is NOT a Palindrome Number\n\n", temp);
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program5">
+            <span class="number">PROGRAM 05</span>
+            <h2>Prime Number</h2>
+            <p class="question">Write a C program to check whether the entered number is prime or not.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i=2, c=0;
+    printf("Enter a Number - ");
+    scanf("%d", &amp;N);
+    while(i&lt;=N){
+        if(N%i==0)
+            c++;
+        i++;
+    }
+    if(c==1)
+        printf("Number %d is a Prime Number.\n",N);
+    else
+        printf("Number %d is Not a Prime Number.\n",N);
+}</code></pre>
+        </section>
+
+        <section class="program program6">
+            <span class="number">PROGRAM 06</span>
+            <h2>Armstrong Numbers</h2>
+            <p class="question">Write a C program to print Armstrong numbers within a given limit.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N = 153, l, t, p, i, arm = 0, Lim, j;
+    printf("Enter a Limit -- ");
+    scanf("%d", &amp;Lim);
+    printf("\n\nAll Armstrong Between Limit are -- \n\n");
+    for(j = 1; j &lt;= Lim ; j++){
+        for(N = j, l = 0 ; N &gt; 0 ; (l++), (N=N/10));
+        for(N = j, arm = 0 ; N &gt; 0 ; (N=N/10)){
+            for(p = 1, i = 1; i &lt;= l; i++)
+                p = p * (N%10);
+            arm = arm + p;
+        }
+        if ( arm == j)
+            printf("%d  ", arm);
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program7">
+            <span class="number">PROGRAM 07</span>
+            <h2>Diamond Pattern</h2>
+            <p class="question">Write a C program to print a diamond pattern using X.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i, j, X = 1, S;
+    printf("Enter a Limit -- ");
+    scanf("%d",&amp;N);
+    S = N;
+    printf("\nDiamond Pattern -- \n\n");
+    for(i=1 ; i&lt;= N+N-1 ; i++){
+        for(j=1 ; j&lt;=S ; j++)
+            printf(" ");
+        for(j=1 ; j&lt;=X ; j++){
+            printf("X ");
+        }
+        X = (i &lt; N)?++X :--X;
+        S = (i &lt; N)?--S :++S;
+        printf("\n");
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program8">
+            <span class="number">PROGRAM 08</span>
+            <h2>Decimal to Binary Conversion</h2>
+            <p class="question">Write a C program to convert a decimal number into binary.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    int N, i, t;
+    char out[33];
+    printf("Enter a Number to find Binary -- ");
+    scanf("%d",&amp;N);
+    t = N;
+    printf("Value of N is -- %d\n\n",N);
+    for(i = 0; N &gt; 0; (N = N / 2), i++){
+    out[i] = 48+(N%2);
+    }
+    out[i]= '\0';
+    strrev(out);
+    printf("Binary of %d is -- %s", t, out);
+}</code></pre>
+        </section>
+
+        <section class="program program9">
+            <span class="number">PROGRAM 09</span>
+            <h2>First and Second Maximum Elements</h2>
+            <p class="question">Write a C program to find the first and second maximum elements in an array.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int arr[] = {44,55,33,22,45,8,2,23,1,4};
+    int N = 10, m1, m2, i;
+    printf("Array Elements are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ", arr[i]);
+    }
+    printf("\n\n First and Second Max Elements are -- \n\n");
+    m1 = m2 = 0;
+    for(i=0 ; i&lt;N ; i++){
+        if(arr[i]&gt;m1){
+            m2=m1;
+            m1=arr[i];
+        }
+        else if(arr[i] &gt; m2 &amp;&amp; arr[i] &lt; m1){
+            m2 = arr[i];
+        }
+    }
+    printf("First Max -- %d\n\n",m1);
+    printf("Second Max -- %d\n\n",m2);
+}</code></pre>
+        </section>
+
+        <section class="program program10">
+            <span class="number">PROGRAM 10</span>
+            <h2>Linear Search and Binary Search</h2>
+            <p class="question">Write a C program to perform linear search and binary search in an array.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void LinearSearch();
+void BinarySearch();
+void main()
+{
+    char c;
+    system("cls");
+    printf("Searching Module ... \n\n");
+    printf("1. Linear Search\n");
+    printf("2. Binary Search\n");
+    printf("3. Exit\n");
+    c = getch();
+    if (c=='1'){
+        LinearSearch();
+    }
+    else if (c=='2'){
+        BinarySearch();
+    }
+    else if (c=='3'){
+        exit(0);
+    }
+    printf("\n Do you want to continue.. press 1 else any key.");
+    c = getch();
+    if (c=='1'){
+        main();
+    }
+}
+void LinearSearch(){
+    int arr[] = {44,55,33,22,45,8,2,23,1,4};
+    int i, c = 0, N = 10, data;
+    system("cls");
+    printf("Linear Search Module...\n\n");
+    printf("Array Elements are -- \n\n");
+    for(i = 0 ; i &lt; N ; i++){
+        printf("%d  ", arr[i]);
+    }
+    printf("\n\n Enter Data to find in Array-- ");
+    scanf("%d",&amp;data);
+    for(i=0 ; i&lt;N ; i++){
+        if(arr[i]==data){
+            printf("Data Found .... %d\n\n", data);
+            c=1;
+            break;
+        }
+    }
+    if(c==0)
+        printf("No Data Found..\n\n");
+}
+void BinarySearch(){
+    int arr[] = {44,55,33,22,45,8,2,23,1,4};
+    int i, c = 0, N = 10, data;
+    int BEG, END, MID;
+    system("cls");
+    printf("Binary Search Module...\n\n");
+    printf("Array Elements are -- \n\n");
+    for(i = 0 ; i &lt; N ; i++){
+        printf("%d  ", arr[i]);
+    }
+    printf("\n\n Enter Data to find in Array-- ");
+    scanf("%d",&amp;data);
+    for(i=0 ; i&lt;N ; i++){
+        if(arr[i]==data){
+            printf("Data Found .... %d\n\n", data);
+            c=1;
+            break;
+        }
+    }
+    if(c==0)
+        printf("No Data Found..\n\n");
+}
+
+
+</code></pre>
+        </section>
+
+        <section class="program program11">
+            <span class="number">PROGRAM 11</span>
+            <h2>Insertion of an Element in an Array</h2>
+            <p class="question">Write a C program to insert a new element at a given position in an array.</p>
+            <pre><code>#include&lt;string.h&gt;
+void main()
+{
+    int arr[11] = {1,2,3,4,5,6,7,8,9,10};
+    int i, j, DATA, POS, N =10;
+    printf("Array Elements are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d  ",arr[i]);
+    }
+    printf("\n\nEnter New Element Data -- ");
+    scanf("%d",&amp;DATA);
+    printf("\nEnter Position To Insert New Element -- ");
+    scanf("%d",&amp;POS);
+    for(i=N ; i&gt;POS ; i--){
+        arr[i] = arr[i-1];
+    }
+    arr[POS] = DATA;
+    N = N+1;
+    printf("\nAfter Insert New Element, Array Elements --\n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d  ",arr[i]);
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program12">
+            <span class="number">PROGRAM 12</span>
+            <h2>Selection Sort and Bubble Sort</h2>
+            <p class="question">Write a C program to sort array elements using selection sort and bubble sort.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;stdlib.h&gt;
+void selectionsort();
+void bubblesort();
+int main()
+{
+char c;
+system("cls");
+printf("1.Selection Sort..\n");
+printf("2.Bubble Sort..\n");
+printf("3.Exit\n");
+c = getch();
+if(c == '1'){
+selectionsort();
+}
+else if(c == '2'){
+bubblesort();
+}
+else if(c == '3'){
+exit(0);
+}
+printf("\nDo you wish to continue? Press 1, else any other key..\n");
+c = getch();
+if(c == '1'){
+main();
+}
+}
+void selectionsort(){
+int arr[10];
+int N=10,i,j,t;
+printf("Enter 10 elements:\n");
+for(i=0;i&lt;N;i++){
+scanf("%d",&amp;arr[i]);
+}
+printf("Array Elements\n");
+for(i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+for(i=0;i&lt;N;i++)
+{
+for(j=i+1;j&lt;N;j++){
+if(arr[i]&gt;arr[j]){
+t=arr[i];
+arr[i]=arr[j];
+arr[j]=t;
+}
+}
+}
+printf("\n Sorted Array\n");
+for (i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+}
+void bubblesort(){
+int arr[10];
+int N=10,i,j,t;
+printf("Enter 10 elements:\n");
+for(i=0;i&lt;N;i++){
+scanf("%d",&amp;arr[i]);
+}
+printf("Array Elements\n");
+for(i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+for(i=0;i&lt;N;i++)
+{
+for(j=0;j&lt;N-1;j++){
+if(arr[j]&gt;arr[j+1]){
+t=arr[j];
+arr[j]=arr[j+1];
+arr[j+1]=t;
+}
+}
+}
+printf("\nSorted Array\n");
+for (i=0;i&lt;N;i++){
+printf("%d ",arr[i]);
+}
+}</code></pre>
+        </section>
+
+        <section class="program program13">
+            <span class="number">PROGRAM 13</span>
+            <h2>Unique and Prime Array Elements</h2>
+            <p class="question">Write a C program to input unique array elements and display prime elements.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int arr[10], N = 10, i, j, k;
+    printf("Enter Unique Array Element -- \n");
+    for(i = 0 ; i &lt; N ; i++){
+        printf("Enter Element [ %d ] -- ", i);
+        scanf("%d", &amp;arr[i]);
+        for(j=0 ; j&lt;i ; j++){
+            if(arr[i]==arr[j]){
+                system("cls");
+                printf("Enter Unique Array Element -- \n");
+                for(k=0 ; k&lt;i ; k++){
+                    printf("Enter Element [ %d ] -- %d\n",k,arr[k]);
+                }
+                i--;
+            }
+        }
+    }
+    printf("Unique Array Element are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        printf("%d ",arr[i]);
+    }
+    printf("\n\nPrime Array Element are -- \n\n");
+    for(i=0 ; i&lt;N ; i++){
+        for(j=2, k=0; j &lt;= arr[i] ; j++){
+            if(arr[i] % j==0){
+                k++;
+            }
+        }
+        if(k==1)
+            printf("%d ", arr[i]);
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program14">
+            <span class="number">PROGRAM 14</span>
+            <h2>Consecutive Digit Combinations</h2>
+            <p class="question">Write a C program to display consecutive digit combinations of a given number.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+#include&lt;stdlib.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    int n,i,j,k;
+    char c[10],t[10];
+    printf("Enter a number--");
+    scanf("%d",&amp;n);
+    int l=strlen(itoa(n,t,10));
+    for (i=0;i&lt;l;i++){
+        for(j=i,k=0;j&lt;l;j++){
+            c[k++]=t[j];
+            c[k]='\0';
+            printf("%s ",c);
+        }
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program15">
+            <span class="number">PROGRAM 15</span>
+            <h2>Matrix Multiplication</h2>
+            <p class="question">Write a C program to multiply two matrices.</p>
+            <pre><code>#include &lt;stdio.h&gt;
+void main()
+{
+    int A[3][3],B[3][3],C[3][3];
+    int R1, R2, C1, C2, i, j, k;
+    printf("Enter rows and columns \n");
+    printf("Enter first matrix rows and columns \n");
+    printf("Enter Row size \n");
+    scanf("%d",&amp;R1);
+    printf("Column size--\n");
+    scanf("%d",&amp;C1);
+
+    printf("Enter rows and columns \n");
+    printf("Enter first matrix rows and columns \n");
+    printf("Enter Row size \n");
+    scanf("%d",&amp;R2);
+    printf("Column size--\n");
+    scanf("%d",&amp;C2);
+
+    if (C1==R2)
+    {
+        printf("Enter first matrix elements --\n");
+        for(i=0;i&lt;R1;i++){
+            for(j=0;j&lt;C1;j++){
+
+                scanf("%d",&amp;A[i][j]);
+            }
+        }
+        printf("Enter second matrix elements --\n");
+        for(i=0;i&lt;R2;i++){
+            for(j=0;j&lt;C2;j++){
+
+                scanf("%d",&amp;B[i][j]);
+            }
+        }
+        printf("First and second matrix elements are--");
+        printf("First matrix elements are--\n");
+        for(i=0;i&lt;R1;i++){
+                for(j=0;j&lt;C1;j++){
+                printf("%d  ",A[i][j]);
+            }
+
+        }
+        printf("Second matrix elements are--\n");
+        for(i=0;i&lt;R2;i++){
+                 for(j=0;j&lt;C2;j++){
+                printf("%d  ",B[i][j]);
+            }
+
+        }
+        printf("\n\nAfter Multiplication--\n\n");
+        for(i=0;i&lt;R1;i++){
+            for(j=0;j&lt;C2;j++){
+                C[i][j]=0;
+                for(k=0;k&lt;C1;k++){
+                    C[i][j]=C[i][j]+(A[i][k]*B[k][j]);
+
+                }
+                printf("%d   ",C[i][j]);
+
+            }
+            printf("\n");
+
+        }
+
+    }
+
+    else {
+        printf("\n\nWrong Rows and Columns....Please Enter Correct rows and columns");
+
+    }
+    return 0;
+}</code></pre>
+        </section>
+
+        <section class="program program16">
+            <span class="number">PROGRAM 16</span>
+            <h2>Sum of Matrix Row Elements</h2>
+            <p class="question">Write a C program to calculate the sum of each row of a matrix.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+  int arr[3] [3] = {1,2,3,4,5,6,7,8,9};
+  int i, j, sum=0;
+  printf("enter matrix element--\n");
+  for(i=0 ; i&lt;3 ; i++){
+    for(j=0 ; j&lt;3; j++){
+            scanf("%d",&amp;arr[i][j]);
+    }
+  }
+  printf("Matrix with sum of rows Elements\n\n");
+  for(i=0 ; i&lt;3 ; i++){
+    for(j=0 ,sum =0 ; j&lt;3; j++){
+      printf("%d ",arr[i][j]);
+      sum = sum + arr[i][j];
+  }
+    printf("= %d\n",sum);
+  }
+}</code></pre>
+        </section>
+
+        <section class="program program17">
+            <span class="number">PROGRAM 17</span>
+            <h2>Sum of Matrix Column Elements</h2>
+            <p class="question">Write a C program to calculate the sum of each column of a matrix.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+  int arr[3] [3] ,out[3];
+  int i, j, sum=0;
+  printf("enter matrix element--\n");
+  for(i=0 ; i&lt;3 ; i++){
+    for(j=0 ; j&lt;3; j++){
+            scanf("%d",&amp;arr[i][j]);
+    }
+  }
+  printf("Matrix with sum of column Elements\n\n");
+  for(i=0 ; i&lt;3 ; i++){
+    for(j=0 ,sum =0 ; j&lt;3; j++){
+      printf("%d ",arr[i][j]);
+      sum = sum + arr[j][i];
+  }
+    out[i] = sum;
+    printf("\n");
+  }
+    printf("--------------\n");
+    printf("%d %d %d",out[0], out[1],out[2]);
+
+}
+</code></pre>
+        </section>
+
+        <section class="program program18">
+            <span class="number">PROGRAM 18</span>
+            <h2>Consecutive Combinations of a String</h2>
+            <p class="question">Write a C program to display consecutive combinations of characters in a string.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+void main()
+{
+    char c[10],t[10];
+    int i,j,k;
+    printf("Enter a string --");
+    gets(c);
+    printf("\n\nseries of string is --\n\n");
+    for(i = 0; c[i]!='\0' ; i++){
+    for( j =i , k=0; c[j]!='\0';j++){
+        t[k++] = c[j];
+        t[k]='\0';
+        printf("%s ",t);
+        }
+
+    }
+
+}</code></pre>
+        </section>
+
+        <section class="program program19">
+            <span class="number">PROGRAM 19</span>
+            <h2>Reverse Digits of Cubes in Series</h2>
+            <p class="question">Write a C program to find cubes of numbers and print their digits in reverse order.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i, c, r;
+    printf("Enter a Limit -- ");
+    scanf("%d", &amp;N);
+    printf("Series is --- \n\n");
+    for(i=1 ; i&lt;= N ; i++){
+        c=i*i*i;
+        for(r=0 ; c&gt;0 ; c=c/10){
+            r=r*10+(c%10);
+        }
+        printf("%d ", r);
+    }
+}</code></pre>
+        </section>
+
+        <section class="program program20">
+            <span class="number">PROGRAM 20</span>
+            <h2>Fibonacci Series</h2>
+            <p class="question">Write a C program to print the Fibonacci series up to a given limit.</p>
+            <pre><code>#include&lt;stdio.h&gt;
+void main()
+{
+    int N, i, a=0, b=1, c;
+    printf("Enter a Limit -- ");
+    scanf("%d", &amp;N);
+    printf("Fibonacci Series is ---\n\n");
+    for(i=0 ; i&lt;=N ; i++){
+        if(i&lt;=1)
+            printf("%d ",i);
+        else{
+            c=a+b;
+            printf("%d  ",c);
+            a=b;
+            b=c;
+        }
+    }
+}</code></pre>
+        </section>
+
+    </main>
+</div>
+
+<footer>
+    <p>© 2026 Lakshyajeet Singh Bhati | C Programming Assignments</p>
+</footer>
+
+</body>
+</html>
